@@ -197,6 +197,10 @@
 
 <a name="Webservers"></a>
 ### Webservers
+* FastaToPDB
+    * ESMFold-based protein structure prediction; accepts FASTA sequences or UniProt IDs
+    * Provides predicted PDB structures and confidence information
+    * Resource: https://fastatopdb.com/
   - Lambda PredictProtein
 [![](https://img.shields.io/badge/DOI-10.1101%2F2022.08.04.502750-lightgrey)](https://doi.org/10.1101/2022.08.04.502750)
     - Based on ColabFold; Limited to sequences up to 500AAs
@@ -204,11 +208,6 @@
   - Robetta
     - Based on RoseTTAFold
     - Resource: https://robetta.bakerlab.org/ 
-
-  * FastaToPDB
-    * ESMFold-based protein structure prediction; accepts FASTA sequences or UniProt IDs
-    * Provides predicted PDB structures and confidence information
-    * Resource: https://fastatopdb.com/
 
 
 ----
