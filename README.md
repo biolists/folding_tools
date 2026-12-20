@@ -204,7 +204,12 @@
   - Robetta
     - Based on RoseTTAFold
     - Resource: https://robetta.bakerlab.org/ 
-fastaToPDB
+
+  * FastaToPDB
+    * ESMFold-based protein structure prediction; accepts FASTA sequences or UniProt IDs
+    * Provides predicted PDB structures and confidence information
+    * Resource: https://fastatopdb.com/
+
 
 ----
 
