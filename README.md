@@ -204,6 +204,7 @@
   - Robetta
     - Based on RoseTTAFold
     - Resource: https://robetta.bakerlab.org/ 
+fastaToPDB
 
 ----
 
